@@ -1,0 +1,25 @@
+Database Schema
+
+The application uses SQLite as a lightweight database.
+
+Table: tasks
+
+| Column Name | Data Type | Description                                 |
+| ----------- | --------- | ------------------------------------------- |
+| id          | INTEGER   | Primary Key (Auto Increment)                |
+| text        | TEXT      | Task description                            |
+| completed   | INTEGER   | Task status (0 = Incomplete, 1 = Completed) |
+
+Explanation
+
+* id uniquely identifies each task.
+* text stores the task content.
+* completed stores task status as 0 or 1.
+
+Sample Data
+
+id | text               | completed
+----------------------------------
+1  | Learn Flask        | 0
+2  | Build Project      | 1
+

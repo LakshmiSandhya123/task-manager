@@ -1,0 +1,72 @@
+API Endpoints
+
+This project follows a RESTful API design using Flask.
+
+
+1. Get All Tasks
+
+Endpoint: GET /tasks
+Description: Retrieves all tasks from the database.
+
+Response:
+
+[
+  {
+    "id": 1,
+    "text": "Complete project",
+    "completed": false
+  }
+]
+
+
+2. Add New Task
+
+Endpoint: POST /tasks
+Description: Adds a new task to the database.
+
+Request Body:
+
+{
+  "text": "Learn Flask",
+  "completed": false
+}
+
+
+Response:
+
+{
+  "message": "added"
+}
+
+
+
+3. Update Task
+
+Endpoint: PUT /tasks/<id>
+Description: Updates an existing task.
+
+Request Body:
+
+{
+  "text": "Learn Flask deeply",
+  "completed": true
+}
+
+Response:
+
+{
+  "message": "updated"
+}
+
+
+4. Delete Task
+
+Endpoint: DELETE /tasks/<id>
+Description: Deletes a task from the database.
+
+Response:
+
+{
+  "message": "deleted"
+}
+
